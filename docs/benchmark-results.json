@@ -1,0 +1,75 @@
+{
+  "id" : "a5f2ef11-dfdd-4b03-affe-4cfddd072aee",
+  "status" : "COMPLETED",
+  "createdAt" : "2026-11-26T09:21:15.392731Z",
+  "completedAt" : "2026-11-26T09:21:16.241400Z",
+  "results" : {
+    "measurements" : [ {
+      "name" : "POSTGRESQL_ONLY",
+      "status" : "MEASURED",
+      "samples" : 100,
+      "meanMs" : 2.316442,
+      "medianMs" : 2.2503,
+      "p95Ms" : 3.4757,
+      "throughputPerSecond" : 1587.775399643068,
+      "collisions" : 0,
+      "cacheHitRatio" : 0.0,
+      "note" : "Destination SELECT only; pooled connection; excludes HTTP and access guard",
+      "collisionFrequency" : 0.0
+    }, {
+      "name" : "REDIS_CACHED",
+      "status" : "MEASURED",
+      "samples" : 100,
+      "meanMs" : 7.411118,
+      "medianMs" : 5.33855,
+      "p95Ms" : 21.884,
+      "throughputPerSecond" : 524.4616794207006,
+      "collisions" : 0,
+      "cacheHitRatio" : 1.0,
+      "note" : "Warm isolated benchmark key; excludes HTTP and PostgreSQL access guard",
+      "collisionFrequency" : 0.0
+    }, {
+      "name" : "BASE62_GENERATION",
+      "status" : "MEASURED",
+      "samples" : 100,
+      "meanMs" : 10.971095,
+      "medianMs" : 4.87075,
+      "p95Ms" : 40.8431,
+      "throughputPerSecond" : 355.63572375070504,
+      "collisions" : 0,
+      "cacheHitRatio" : null,
+      "note" : "Includes PostgreSQL sequence allocation; collisions within measured sample",
+      "collisionFrequency" : 0.0
+    }, {
+      "name" : "RANDOM_GENERATION",
+      "status" : "MEASURED",
+      "samples" : 100,
+      "meanMs" : 0.263551,
+      "medianMs" : 0.0405,
+      "p95Ms" : 0.3754,
+      "throughputPerSecond" : 9052.886965653346,
+      "collisions" : 0,
+      "cacheHitRatio" : null,
+      "note" : "Collisions within measured sample",
+      "collisionFrequency" : 0.0
+    }, {
+      "name" : "HASH_GENERATION",
+      "status" : "MEASURED",
+      "samples" : 100,
+      "meanMs" : 0.132434,
+      "medianMs" : 0.04325,
+      "p95Ms" : 0.1794,
+      "throughputPerSecond" : 16285.318785115218,
+      "collisions" : 0,
+      "cacheHitRatio" : null,
+      "note" : "Collisions within measured sample",
+      "collisionFrequency" : 0.0
+    } ],
+    "iterations" : 100,
+    "concurrency" : 4,
+    "environment" : "Local JVM; microbenchmark with scheduler/network/database noise; compare repeated runs",
+    "synthetic" : false,
+    "warmupOperationsPerStage" : 10
+  },
+  "error" : null
+}

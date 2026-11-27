@@ -1,0 +1,58 @@
+# Local, isolated rehearsal of the free-cloud container. No cloud resources are created.
+name: linkverse-deploy-check
+services:
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: linkverse
+      POSTGRES_USER: linkverse
+      POSTGRES_PASSWORD: ${DEPLOY_DB_PASSWORD:?Run scripts/test-deployment.ps1 first}
+    volumes: ["check-postgres:/var/lib/postgresql/data"]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U linkverse -d linkverse"]
+      interval: 3s
+      timeout: 3s
+      retries: 30
+  redis:
+    image: redis:7.4-alpine
+    environment:
+      REDIS_PASSWORD: ${DEPLOY_REDIS_PASSWORD:?Run scripts/test-deployment.ps1 first}
+      REDISCLI_AUTH: ${DEPLOY_REDIS_PASSWORD:?Run scripts/test-deployment.ps1 first}
+    command: ["sh", "-c", "exec redis-server --requirepass \"$$REDIS_PASSWORD\" --maxmemory 25mb --maxmemory-policy allkeys-lru --save ''"]
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 3s
+      timeout: 3s
+      retries: 30
+  app:
+    build:
+      context: ..
+      dockerfile: Dockerfile
+    image: linkverse:deploy-check
+    environment:
+      PORT: 8080
+      DATABASE_URL: jdbc:postgresql://postgres:5432/linkverse
+      DATABASE_USER: linkverse
+      DATABASE_PASSWORD: ${DEPLOY_DB_PASSWORD}
+      REDIS_URL: redis://:${DEPLOY_REDIS_PASSWORD}@redis:6379
+      BASE_URL: http://localhost:8088
+      RATE_LIMIT: 10000
+    ports: ["127.0.0.1:8088:8080"]
+    depends_on:
+      postgres: {condition: service_healthy}
+      redis: {condition: service_healthy}
+    mem_limit: 512m
+    cpus: 1
+    healthcheck:
+      test: ["CMD-SHELL", "curl --fail --silent http://127.0.0.1:8080/api/health >/dev/null"]
+      interval: 5s
+      timeout: 8s
+      start_period: 120s
+      retries: 40
+volumes:
+  check-postgres:
+networks:
+  default:
+    ipam:
+      config:
+        - subnet: ${DEPLOY_CHECK_SUBNET:-10.253.86.0/24}

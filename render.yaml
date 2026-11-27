@@ -1,0 +1,55 @@
+# Free-only deployment. No paid compute, disks, replicas or preview environments.
+previews:
+  generation: "off"
+
+services:
+  - type: web
+    name: linkverse-web
+    runtime: docker
+    plan: free
+    region: singapore
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
+    autoDeployTrigger: "off"
+    healthCheckPath: /api/health
+    envVars:
+      - key: SPRING_PROFILES_ACTIVE
+        value: cloud
+      - key: FRONTEND_ENABLED
+        value: "true"
+      - key: DATABASE_URL
+        fromDatabase:
+          name: linkverse-postgres
+          property: connectionString
+      - key: DATABASE_USER
+        fromDatabase:
+          name: linkverse-postgres
+          property: user
+      - key: DATABASE_PASSWORD
+        fromDatabase:
+          name: linkverse-postgres
+          property: password
+      - key: REDIS_URL
+        fromService:
+          type: keyvalue
+          name: linkverse-cache
+          property: connectionString
+      - key: DEMO_ENABLED
+        value: "true"
+
+  - type: keyvalue
+    name: linkverse-cache
+    plan: free
+    region: singapore
+    maxmemoryPolicy: allkeys-lru
+    persistenceMode: "off"
+    ipAllowList: []
+
+databases:
+  - name: linkverse-postgres
+    plan: free
+    region: singapore
+    databaseName: linkverse
+    user: linkverse
+    postgresMajorVersion: "16"
+    ipAllowList: []

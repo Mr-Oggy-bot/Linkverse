@@ -1,0 +1,13 @@
+**/node_modules
+**/dist
+**/target
+**/.git
+**/.sites-runtime
+**/*.log
+**/*.tsbuildinfo
+**/.env
+**/.env.*
+backend/src/test
+.runtime
+.idea
+.vscode

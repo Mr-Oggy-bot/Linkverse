@@ -1,0 +1,397 @@
+﻿{
+    "dashboard":  {
+                      "dataset":  "synthetic",
+                      "totalLinks":  6,
+                      "activeLinks":  4,
+                      "expiredLinks":  1,
+                      "totalClicks":  780,
+                      "cacheHitRatio":  0.8012820512820513,
+                      "averageRedirectLatencyMs":  8.086083661538462,
+                      "clicksOverTime":  [
+                                             {
+                                                 "label":  "2026-11-10",
+                                                 "value":  37
+                                             },
+                                             {
+                                                 "label":  "2026-11-11",
+                                                 "value":  71
+                                             },
+                                             {
+                                                 "label":  "2026-11-12",
+                                                 "value":  58
+                                             },
+                                             {
+                                                 "label":  "2026-11-13",
+                                                 "value":  65
+                                             },
+                                             {
+                                                 "label":  "2026-11-14",
+                                                 "value":  55
+                                             },
+                                             {
+                                                 "label":  "2026-11-15",
+                                                 "value":  50
+                                             },
+                                             {
+                                                 "label":  "2026-11-16",
+                                                 "value":  52
+                                             },
+                                             {
+                                                 "label":  "2026-11-17",
+                                                 "value":  54
+                                             },
+                                             {
+                                                 "label":  "2026-11-18",
+                                                 "value":  69
+                                             },
+                                             {
+                                                 "label":  "2026-11-19",
+                                                 "value":  55
+                                             },
+                                             {
+                                                 "label":  "2026-11-20",
+                                                 "value":  45
+                                             },
+                                             {
+                                                 "label":  "2026-11-21",
+                                                 "value":  55
+                                             },
+                                             {
+                                                 "label":  "2026-11-22",
+                                                 "value":  35
+                                             },
+                                             {
+                                                 "label":  "2026-11-23",
+                                                 "value":  52
+                                             },
+                                             {
+                                                 "label":  "2026-11-24",
+                                                 "value":  27
+                                             }
+                                         ],
+                      "popularLinks":  [
+                                           {
+                                               "label":  "GrnnsY8sWC",
+                                               "value":  180
+                                           },
+                                           {
+                                               "label":  "urlQjz83",
+                                               "value":  160
+                                           },
+                                           {
+                                               "label":  "Q0v",
+                                               "value":  140
+                                           },
+                                           {
+                                               "label":  "tYIkvqCKQu",
+                                               "value":  120
+                                           },
+                                           {
+                                               "label":  "O9vm81J4",
+                                               "value":  100
+                                           },
+                                           {
+                                               "label":  "Q0u",
+                                               "value":  80
+                                           }
+                                       ],
+                      "devices":  [
+                                      {
+                                          "label":  "mobile",
+                                          "value":  251
+                                      },
+                                      {
+                                          "label":  "desktop",
+                                          "value":  243
+                                      },
+                                      {
+                                          "label":  "tablet",
+                                          "value":  286
+                                      }
+                                  ],
+                      "browsers":  [
+                                       {
+                                           "label":  "Chrome",
+                                           "value":  176
+                                       },
+                                       {
+                                           "label":  "Edge",
+                                           "value":  210
+                                       },
+                                       {
+                                           "label":  "Firefox",
+                                           "value":  195
+                                       },
+                                       {
+                                           "label":  "Safari",
+                                           "value":  199
+                                       }
+                                   ],
+                      "referrers":  [
+                                        {
+                                            "label":  "google.com",
+                                            "value":  208
+                                        },
+                                        {
+                                            "label":  "github.com",
+                                            "value":  187
+                                        },
+                                        {
+                                            "label":  "university.example",
+                                            "value":  203
+                                        },
+                                        {
+                                            "label":  "direct",
+                                            "value":  182
+                                        }
+                                    ],
+                      "geography":  [
+                                        {
+                                            "label":  "USA [synthetic]",
+                                            "value":  200
+                                        },
+                                        {
+                                            "label":  "UK [synthetic]",
+                                            "value":  191
+                                        },
+                                        {
+                                            "label":  "India [synthetic]",
+                                            "value":  197
+                                        },
+                                        {
+                                            "label":  "Germany [synthetic]",
+                                            "value":  192
+                                        }
+                                    ],
+                      "latencyDefinition":  "Server resolution time through access checks and destination lookup; excludes HTTP transit, click insert/commit and after-commit delivery"
+                  },
+    "links":  [
+                  {
+                      "id":  "6fa4f14c-de0a-4915-b8d3-8f4d569fd62d",
+                      "code":  "GrnnsY8sWC",
+                      "shortUrl":  "http://localhost:8080/r/GrnnsY8sWC",
+                      "targetUrl":  "https://example.com/demo/5",
+                      "title":  "[DEMO] University resource 6",
+                      "category":  "Campus",
+                      "androidUrl":  null,
+                      "iosUrl":  null,
+                      "passwordProtected":  false,
+                      "active":  true,
+                      "oneTime":  false,
+                      "consumedAt":  null,
+                      "expiresAt":  "2026-11-23T10:10:01.632777Z",
+                      "tags":  [
+                                   "synthetic",
+                                   "demo"
+                               ],
+                      "algorithm":  "HASH",
+                      "synthetic":  true,
+                      "createdAt":  "2026-11-24T10:10:01.873547Z",
+                      "updatedAt":  "2026-11-24T10:10:01.873547Z",
+                      "version":  2
+                  },
+                  {
+                      "id":  "228d54dd-cf40-40be-b9c8-cfe54e269914",
+                      "code":  "urlQjz83",
+                      "shortUrl":  "http://localhost:8080/r/urlQjz83",
+                      "targetUrl":  "https://example.com/demo/4",
+                      "title":  "[DEMO] University resource 5",
+                      "category":  "Study",
+                      "androidUrl":  null,
+                      "iosUrl":  null,
+                      "passwordProtected":  false,
+                      "active":  false,
+                      "oneTime":  false,
+                      "consumedAt":  null,
+                      "expiresAt":  null,
+                      "tags":  [
+                                   "synthetic",
+                                   "demo"
+                               ],
+                      "algorithm":  "RANDOM",
+                      "synthetic":  true,
+                      "createdAt":  "2026-11-24T10:10:01.340603Z",
+                      "updatedAt":  "2026-11-24T10:10:01.340603Z",
+                      "version":  2
+                  },
+                  {
+                      "id":  "49069375-4ee6-46d4-bea8-b65a4319bfb6",
+                      "code":  "Q0v",
+                      "shortUrl":  "http://localhost:8080/r/Q0v",
+                      "targetUrl":  "https://example.com/demo/3",
+                      "title":  "[DEMO] University resource 4",
+                      "category":  "Campus",
+                      "androidUrl":  null,
+                      "iosUrl":  null,
+                      "passwordProtected":  false,
+                      "active":  true,
+                      "oneTime":  false,
+                      "consumedAt":  null,
+                      "expiresAt":  null,
+                      "tags":  [
+                                   "synthetic",
+                                   "demo"
+                               ],
+                      "algorithm":  "BASE62",
+                      "synthetic":  true,
+                      "createdAt":  "2026-11-24T10:10:00.789208Z",
+                      "updatedAt":  "2026-11-24T10:10:00.789208Z",
+                      "version":  2
+                  },
+                  {
+                      "id":  "cc87deef-9b9a-48e5-8dd2-c75dd5b88f78",
+                      "code":  "tYIkvqCKQu",
+                      "shortUrl":  "http://localhost:8080/r/tYIkvqCKQu",
+                      "targetUrl":  "https://example.com/demo/2",
+                      "title":  "[DEMO] University resource 3",
+                      "category":  "Study",
+                      "androidUrl":  null,
+                      "iosUrl":  null,
+                      "passwordProtected":  false,
+                      "active":  true,
+                      "oneTime":  false,
+                      "consumedAt":  null,
+                      "expiresAt":  null,
+                      "tags":  [
+                                   "synthetic",
+                                   "demo"
+                               ],
+                      "algorithm":  "HASH",
+                      "synthetic":  true,
+                      "createdAt":  "2026-11-24T10:10:00.170404Z",
+                      "updatedAt":  "2026-11-24T10:10:00.170404Z",
+                      "version":  2
+                  },
+                  {
+                      "id":  "616eddce-aee5-420b-990a-2f0bf3d01fb2",
+                      "code":  "O9vm81J4",
+                      "shortUrl":  "http://localhost:8080/r/O9vm81J4",
+                      "targetUrl":  "https://example.com/demo/1",
+                      "title":  "[DEMO] University resource 2",
+                      "category":  "Campus",
+                      "androidUrl":  null,
+                      "iosUrl":  null,
+                      "passwordProtected":  false,
+                      "active":  true,
+                      "oneTime":  false,
+                      "consumedAt":  null,
+                      "expiresAt":  null,
+                      "tags":  [
+                                   "synthetic",
+                                   "demo"
+                               ],
+                      "algorithm":  "RANDOM",
+                      "synthetic":  true,
+                      "createdAt":  "2026-11-24T10:09:59.655056Z",
+                      "updatedAt":  "2026-11-24T10:09:59.655636Z",
+                      "version":  2
+                  },
+                  {
+                      "id":  "ddd06f49-ce67-419b-9873-a8ac4f8ded33",
+                      "code":  "Q0u",
+                      "shortUrl":  "http://localhost:8080/r/Q0u",
+                      "targetUrl":  "https://example.com/demo/0",
+                      "title":  "[DEMO] University resource 1",
+                      "category":  "Study",
+                      "androidUrl":  null,
+                      "iosUrl":  null,
+                      "passwordProtected":  false,
+                      "active":  true,
+                      "oneTime":  false,
+                      "consumedAt":  null,
+                      "expiresAt":  null,
+                      "tags":  [
+                                   "synthetic",
+                                   "demo"
+                               ],
+                      "algorithm":  "BASE62",
+                      "synthetic":  true,
+                      "createdAt":  "2026-11-24T10:09:59.156234Z",
+                      "updatedAt":  "2026-11-24T10:09:59.156234Z",
+                      "version":  2
+                  }
+              ],
+    "capturedAt":  "2026-11-27T21:22:34.7143922Z",
+    "benchmark":  {
+                      "id":  "6c7c9a49-bab8-48e5-978c-25b7eba18c20",
+                      "status":  "COMPLETED",
+                      "createdAt":  "2026-11-26T09:27:57.520734Z",
+                      "completedAt":  "2026-11-26T09:27:58.705877Z",
+                      "results":  {
+                                      "measurements":  [
+                                                           {
+                                                               "name":  "POSTGRESQL_ONLY",
+                                                               "status":  "MEASURED",
+                                                               "samples":  200,
+                                                               "meanMs":  3.5293315,
+                                                               "medianMs":  3.1589,
+                                                               "p95Ms":  5.886,
+                                                               "throughputPerSecond":  1087.3211288785424,
+                                                               "collisions":  0,
+                                                               "cacheHitRatio":  0.0,
+                                                               "note":  "Destination SELECT only; pooled connection; excludes HTTP and access guard",
+                                                               "collisionFrequency":  0.0
+                                                           },
+                                                           {
+                                                               "name":  "REDIS_CACHED",
+                                                               "status":  "MEASURED",
+                                                               "samples":  200,
+                                                               "meanMs":  7.2573775,
+                                                               "medianMs":  4.8443,
+                                                               "p95Ms":  19.331,
+                                                               "throughputPerSecond":  541.1662457295218,
+                                                               "collisions":  0,
+                                                               "cacheHitRatio":  1.0,
+                                                               "note":  "Warm isolated benchmark key; excludes HTTP and PostgreSQL access guard",
+                                                               "collisionFrequency":  0.0
+                                                           },
+                                                           {
+                                                               "name":  "BASE62_GENERATION",
+                                                               "status":  "MEASURED",
+                                                               "samples":  200,
+                                                               "meanMs":  4.9246605,
+                                                               "medianMs":  4.3607,
+                                                               "p95Ms":  8.7457,
+                                                               "throughputPerSecond":  785.2430837752289,
+                                                               "collisions":  0,
+                                                               "cacheHitRatio":  null,
+                                                               "note":  "Includes PostgreSQL sequence allocation; collisions within measured sample",
+                                                               "collisionFrequency":  0.0
+                                                           },
+                                                           {
+                                                               "name":  "RANDOM_GENERATION",
+                                                               "status":  "MEASURED",
+                                                               "samples":  200,
+                                                               "meanMs":  0.4405055,
+                                                               "medianMs":  0.2999,
+                                                               "p95Ms":  1.1201,
+                                                               "throughputPerSecond":  8705.568952458889,
+                                                               "collisions":  0,
+                                                               "cacheHitRatio":  null,
+                                                               "note":  "Collisions within measured sample",
+                                                               "collisionFrequency":  0.0
+                                                           },
+                                                           {
+                                                               "name":  "HASH_GENERATION",
+                                                               "status":  "MEASURED",
+                                                               "samples":  200,
+                                                               "meanMs":  0.182487,
+                                                               "medianMs":  0.0659,
+                                                               "p95Ms":  0.7083,
+                                                               "throughputPerSecond":  19267.822736030826,
+                                                               "collisions":  0,
+                                                               "cacheHitRatio":  null,
+                                                               "note":  "Collisions within measured sample",
+                                                               "collisionFrequency":  0.0
+                                                           }
+                                                       ],
+                                      "iterations":  200,
+                                      "concurrency":  4,
+                                      "environment":  "Local JVM; microbenchmark with scheduler/network/database noise; compare repeated runs",
+                                      "synthetic":  false,
+                                      "warmupOperationsPerStage":  10
+                                  },
+                      "error":  null
+                  },
+    "kind":  "synthetic"
+}

@@ -1,0 +1,86 @@
+{
+    "data":  {
+                 "id":  "6c7c9a49-bab8-48e5-978c-25b7eba18c20",
+                 "status":  "COMPLETED",
+                 "createdAt":  "2026-11-26T09:27:57.520734Z",
+                 "completedAt":  "2026-11-26T09:27:58.705877Z",
+                 "results":  {
+                                 "measurements":  [
+                                                      {
+                                                          "name":  "POSTGRESQL_ONLY",
+                                                          "status":  "MEASURED",
+                                                          "samples":  200,
+                                                          "meanMs":  3.5293315,
+                                                          "medianMs":  3.1589,
+                                                          "p95Ms":  5.886,
+                                                          "throughputPerSecond":  1087.3211288785424,
+                                                          "collisions":  0,
+                                                          "cacheHitRatio":  0.0,
+                                                          "note":  "Destination SELECT only; pooled connection; excludes HTTP and access guard",
+                                                          "collisionFrequency":  0.0
+                                                      },
+                                                      {
+                                                          "name":  "REDIS_CACHED",
+                                                          "status":  "MEASURED",
+                                                          "samples":  200,
+                                                          "meanMs":  7.2573775,
+                                                          "medianMs":  4.8443,
+                                                          "p95Ms":  19.331,
+                                                          "throughputPerSecond":  541.1662457295218,
+                                                          "collisions":  0,
+                                                          "cacheHitRatio":  1.0,
+                                                          "note":  "Warm isolated benchmark key; excludes HTTP and PostgreSQL access guard",
+                                                          "collisionFrequency":  0.0
+                                                      },
+                                                      {
+                                                          "name":  "BASE62_GENERATION",
+                                                          "status":  "MEASURED",
+                                                          "samples":  200,
+                                                          "meanMs":  4.9246605,
+                                                          "medianMs":  4.3607,
+                                                          "p95Ms":  8.7457,
+                                                          "throughputPerSecond":  785.2430837752289,
+                                                          "collisions":  0,
+                                                          "cacheHitRatio":  null,
+                                                          "note":  "Includes PostgreSQL sequence allocation; collisions within measured sample",
+                                                          "collisionFrequency":  0.0
+                                                      },
+                                                      {
+                                                          "name":  "RANDOM_GENERATION",
+                                                          "status":  "MEASURED",
+                                                          "samples":  200,
+                                                          "meanMs":  0.4405055,
+                                                          "medianMs":  0.2999,
+                                                          "p95Ms":  1.1201,
+                                                          "throughputPerSecond":  8705.568952458889,
+                                                          "collisions":  0,
+                                                          "cacheHitRatio":  null,
+                                                          "note":  "Collisions within measured sample",
+                                                          "collisionFrequency":  0.0
+                                                      },
+                                                      {
+                                                          "name":  "HASH_GENERATION",
+                                                          "status":  "MEASURED",
+                                                          "samples":  200,
+                                                          "meanMs":  0.182487,
+                                                          "medianMs":  0.0659,
+                                                          "p95Ms":  0.7083,
+                                                          "throughputPerSecond":  19267.822736030826,
+                                                          "collisions":  0,
+                                                          "cacheHitRatio":  null,
+                                                          "note":  "Collisions within measured sample",
+                                                          "collisionFrequency":  0.0
+                                                      }
+                                                  ],
+                                 "iterations":  200,
+                                 "concurrency":  4,
+                                 "environment":  "Local JVM; microbenchmark with scheduler/network/database noise; compare repeated runs",
+                                 "synthetic":  false,
+                                 "warmupOperationsPerStage":  10
+                             },
+                 "error":  null
+             },
+    "meta":  {
+                 "timestamp":  "2026-11-26T09:27:58.775449Z"
+             }
+}

@@ -1,0 +1,35 @@
+name: linkverse
+services:
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: ${DATABASE_NAME:-linkverse}
+      POSTGRES_USER: ${DATABASE_USER:-linkverse}
+      POSTGRES_PASSWORD: ${DATABASE_PASSWORD:-linkverse_local}
+    ports: ["127.0.0.1:5432:5432"]
+    volumes: ["linkverse-postgres:/var/lib/postgresql/data"]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $$POSTGRES_USER -d $$POSTGRES_DB"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+    restart: unless-stopped
+  redis:
+    image: redis:7.4-alpine
+    command: ["redis-server", "--appendonly", "yes", "--maxmemory", "128mb", "--maxmemory-policy", "allkeys-lru"]
+    ports: ["127.0.0.1:6379:6379"]
+    volumes: ["linkverse-redis:/data"]
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+    restart: unless-stopped
+volumes:
+  linkverse-postgres:
+  linkverse-redis:
+networks:
+  default:
+    ipam:
+      config:
+        - subnet: ${LINKVERSE_SUBNET:-10.253.84.0/24}

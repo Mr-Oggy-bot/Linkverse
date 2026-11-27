@@ -1,0 +1,18 @@
+spring:
+  datasource:
+    hikari:
+      minimum-idle: 1
+  data:
+    redis:
+      url: ${REDIS_URL:}
+      connect-timeout: 1s
+      timeout: 500ms
+server:
+  forward-headers-strategy: framework
+  shutdown: graceful
+  tomcat:
+    threads:
+      max: 32
+      min-spare: 4
+app:
+  frontend-enabled: true
