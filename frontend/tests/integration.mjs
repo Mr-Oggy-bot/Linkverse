@@ -52,8 +52,10 @@ test('link creation, search, public password resolution and editing use the actu
   assert.equal(resolved.response.status, 200); assert.equal(resolved.data.destination, input.targetUrl);
   const updated = await request(`/links/${link.id}`, { method: 'PUT', body: JSON.stringify({ ...input, alias: undefined, algorithm: undefined, targetUrl: 'https://example.com/frontend-updated', title: 'Updated frontend verification' }) });
   assert.equal(updated.response.status, 200); assert.equal(updated.data.passwordProtected, true); link = updated.data;
+  const editedResolution = await request(`/public/links/${link.code}/resolve`, { method: 'POST', body: JSON.stringify({ password: 'link-test-pass' }) });
+  assert.equal(editedResolution.response.status, 200); assert.equal(editedResolution.data.destination, 'https://example.com/frontend-updated');
 });
-test('authenticated SSE survives the frontend proxy and delivers a real click event', async () => {
+test('authenticated SSE survives the frontend proxy and delivers a real click event', { skip: process.env.LINKVERSE_SKIP_SSE === '1' ? 'Cloudflare Quick Tunnels do not support SSE' : false }, async () => {
   const controller = new AbortController(); const timer = setTimeout(() => controller.abort(), 10000);
   const response = await fetch(`${base}/api/analytics/live`, { headers: { Authorization: `Bearer ${token}` }, signal: controller.signal });
   assert.equal(response.status, 200);

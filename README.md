@@ -55,6 +55,8 @@ The script prints the generated local password. Save it or supply `-Email` and `
 
 The complete frontend and API can run from one Java 21 production container using the root `Dockerfile`. `render.yaml` defines a free-only web service, PostgreSQL and cache. See [deployment setup](docs/DEPLOYMENT.md) and [actual deployment checks](docs/DEPLOYMENT_TEST_REPORT.md). A signed-in hosting account and explicit authorization for any source upload are required before publication. No cloud deployment or GitHub push is performed automatically by the local scripts.
 
+A temporary public demo can also run through Docker and Cloudflare Quick Tunnel with no billing account. See [public demo start/stop instructions](docs/PUBLIC_DEMO.md). This requires the host computer to remain awake and online; the address changes when the tunnel restarts, and live SSE is unavailable through Quick Tunnels. On 28 November 2026, the public HTTPS frontend/API passed five integration checks, with the unsupported SSE check explicitly skipped. Render provisioning was blocked by its payment-verification requirement even with the free database plan selected.
+
 ## Architecture
 
 ```mermaid

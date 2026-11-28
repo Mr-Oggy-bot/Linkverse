@@ -1,5 +1,7 @@
 # Free-tier deployment
 
+Current status (28 November 2026): the approved source upload to private GitHub is complete. Render CLI sign-in succeeded, but its free PostgreSQL creation request was blocked by HTTP 402 requiring payment verification; no Render resources were created. The selected temporary route is [Docker with Cloudflare Quick Tunnel](PUBLIC_DEMO.md), verified through its public HTTPS address. It requires the local computer to remain online.
+
 The deployment package runs the built React frontend and the Java 21 API in **one container and one web service**. PostgreSQL and Redis-compatible caching stay separate. The browser uses relative `/api` requests, so published pages never call the visitor's localhost. Browser navigation to `/r/{code}` loads the frontend password/error flow; API clients retain the original HTTP 302 behavior.
 
 ## Render configuration

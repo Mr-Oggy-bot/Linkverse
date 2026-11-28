@@ -1,6 +1,10 @@
 # Deployment preparation verification
 
-Verified locally on **28 November 2026**. **No internet deployment has been created yet.** Render account authorization and an authorized source repository are still required. The selected budget is free-only.
+Verified on **28 November 2026**. The selected budget is free-only. The source was uploaded with explicit permission to the private repository `Mr-Oggy-bot/linkverse-deployment`. Render sign-in succeeded, but creating PostgreSQL with `plan=free` returned HTTP 402 requiring payment information. No Render resources were created.
+
+The packaged Docker app was subsequently published through a **temporary Cloudflare Quick Tunnel**. Public HTTPS checks passed for database/cache health, CORS, generated public short URLs and one-time browser navigation without premature consumption. Five frontend/API integration checks passed through that public address: assets, authentication, protected link creation/editing/resolution, real benchmarks and dataset separation. The SSE check was explicitly skipped because Quick Tunnels do not support SSE. This public demo requires the computer, Docker and tunnel to stay running; it is not independent cloud hosting. See [PUBLIC_DEMO.md](PUBLIC_DEMO.md).
+
+The table below records the production-container rehearsal, including the full SSE check on the local connection:
 
 | Check | Actual result |
 |---|---|
